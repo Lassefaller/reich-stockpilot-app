@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "StockPilot",
+  "short_name": "StockPilot",
+  "description": "Lager scannen, entnehmen und nachbestellen – Reich Haustechnik",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#003e93",
+  "theme_color": "#003e93",
+  "lang": "de",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Scannen", "url": "/#scan", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Nachbestellen", "url": "/#nachbestellen", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
